@@ -33,6 +33,12 @@ Exemplo:
 - **No projeto quero**: Aprender e crescer com mulheres maravilhosas que se tornem amigas.
 - **Fato curioso**: Sou gateira e tenho dois gatos, o Jorge e a Antônia, além disso, estou em transição de carreira e sou redatora há 14 anos.
 
+## Clarice Regina
+
+- **Área de interesse**: Desenvolvimento Fullstack
+- **Linguagem principal**: Python, Java, HTML, CSS, JavaScript, Angular.
+- **No projeto quero**: Contribuir com meus conhecimentos e absorver conhecimentos das companheiras de equipe.
+- **Fato curioso**: Tenho uma gata e um rato e sou nômade digital.
 ---
 
 ## 🔥 Desafio Extra
